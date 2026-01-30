@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+__pycache__/
+
+# CSVs y archivos de salida
+*.csv
+
+# IDEs
+.vscode/
+.idea/
